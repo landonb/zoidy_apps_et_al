@@ -84,6 +84,8 @@
   ansible.builtin.file: path="{{ zoidy_homefries_dls_fonts_dir }}/" state=directory
 
 - name: Ensure destination font directories exist
+  # CRUMB: Note XDG_DATA_HOME technically dynamic, but not gonna plumb here,
+  # i.e., should prefer XDG_DATA_HOME if set, fallback ${HOME}/.local/share/.
   ansible.builtin.file:
     path="{{ ansible_facts['env']['HOME'] }}/.local/share/fonts/{{ item.zip_base | regex_replace(zip_file_regex) }}/"
     state=directory
