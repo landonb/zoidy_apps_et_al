@@ -104,7 +104,7 @@
     #   gsettings list-recursively org.gnucash.GnuCash.general
 
     # Edit > Preferences > General > Retain log/backup files > ✓ Never
-    # 
+    #
     # - OPINE/2021-03-13: I mostly import data, and don't make too many
     #   edits or new transactions in the application. But mostly I'm
     #   diligent about saving (and committing to a repo), so I don't feel
@@ -261,4 +261,3 @@
 #
 #   [report]
 #   currency-choice-other=false
-
