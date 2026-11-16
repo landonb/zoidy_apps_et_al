@@ -103,6 +103,14 @@
     # REFER:
     #   gsettings list-recursively org.gnucash.GnuCash.general
 
+    # Edit > Preferences > General > x Show splash screen
+    # - OPINE/2026-11-15: I'm conflicted on disabling this.
+    #   - I like really like GnuCash, so it's nice to see it introduce itself.
+    #   - On the other hand, opening the ledger immediately is more "elegant".
+    - schema: "org.gnucash.GnuCash.general"
+      key: "show-splash-screen"
+      val: "false"
+
     # Edit > Preferences > General > Retain log/backup files > ✓ Never
     #
     # - OPINE/2021-03-13: I mostly import data, and don't make too many
